@@ -1,0 +1,13 @@
+# Python environment (each person makes their own, 1.7 GB)
+venv/
+__pycache__/
+
+# Dataset is too big for Git (320 MB). Download it from Kaggle instead (see README).
+American Sign Language Digits Dataset/
+
+# Webcam photos from capture.py (personal photos, and large)
+data/
+
+# Temporary and Mac system files
+_samples/
+.DS_Store
