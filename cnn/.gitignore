@@ -11,3 +11,8 @@ data/
 # Temporary and Mac system files
 _samples/
 .DS_Store
+
+# Copies made by sv/run_sim.sh (originals live in fpga_export/)
+sv/*.mem
+sv/cnn_params.svh
+sv/*.vvp
