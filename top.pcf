@@ -1,0 +1,8 @@
+set_io SD_MISO 31
+set_io SD_MOSI 35
+set_io SD_SCK 32
+set_io SD_CS 27
+
+set_io led_red 2
+set_io led_green 3
+set_io led_blue 47
