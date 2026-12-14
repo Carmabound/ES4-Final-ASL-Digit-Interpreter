@@ -1,0 +1,31 @@
+Loaded 5000 photos
+2 filters, run 1: 96.6%
+2 filters, run 2: 95.5%
+2 filters, run 3: 95.4%
+4 filters, run 1: 97.1%
+4 filters, run 2: 98.4%
+4 filters, run 3: 97.3%
+8 filters, run 1: 98.4%
+8 filters, run 2: 98.6%
+8 filters, run 3: 98.7%
+
+Filters | Avg accuracy | Worst | Best  | Weights | Memory
+      2 |       95.8% | 95.4% | 96.6% |    3330 | 26.6 kbit
+      4 |       97.6% | 97.1% | 98.4% |    6650 | 53.2 kbit
+      8 |       98.6% | 98.4% | 98.7% |   13290 | 106.3 kbit
+
+Recommendation: 4 filters (97.6% vs best 98.6%)
+Saved cnn_4_filters.keras for the FPGA export step
+
+Confusion table (rows = real digit, columns = CNN's answer)
+        0    1    2    3    4    5    6    7    8    9
+   0  100    0    0    0    0    0    0    0    0    0   100% right
+   1    0  100    0    0    0    0    0    0    0    0   100% right
+   2    0    0  100    0    0    0    0    0    0    0   100% right
+   3    0    0    0   99    0    0    0    0    0    1   99% right
+   4    0    0    0    0   97    0    2    0    0    1   97% right
+   5    0    0    0    0    0  100    0    0    0    0   100% right
+   6    0    0    4    0    1    0   95    0    0    0   95% right
+   7    0    0    0    0    2    0    1   97    0    0   97% right
+   8    0    0    0    0    0    0    0    3   96    1   96% right
+   9    0    0    0    0    0    0    0    0    0  100   100% right
