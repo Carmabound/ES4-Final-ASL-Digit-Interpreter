@@ -1,8 +1,24 @@
+# Inputs
+set_io -pullup yes clock 20
+
+# Outputs
+set_io test 38 #25.125 MHz
+set_io vsync 23 #VSYNC
+set_io hsync 25 #HSYNC
+set_io rgb_gen[0] 26 #BLUE0
+set_io rgb_gen[1] 27 #BLUE1
+set_io rgb_gen[2] 32 #GRN0
+set_io rgb_gen[3] 35 #GRN1
+set_io rgb_gen[4] 31 #RED0
+set_io rgb_gen[5] 37 #RED1
+
+# Inputs
 set_io SD_MISO 31
 set_io SD_MOSI 35
 set_io SD_SCK 32
 set_io SD_CS 27
 
+# Outputs
 set_io led_red 2
 set_io led_green 3
 set_io led_blue 47
