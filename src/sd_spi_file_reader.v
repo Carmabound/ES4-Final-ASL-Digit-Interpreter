@@ -10,7 +10,7 @@
 //--------------------------------------------------------------------------------------------------------
 
 module sd_spi_file_reader #(
-    parameter            FILE_NAME_LEN = 11           , // length of FILE_NAME (in bytes). Since the length of "example.txt" is 11, so here is 11.
+    parameter            FILE_NAME_LEN = 10           , // length of FILE_NAME (in bytes). Since the length of "example.txt" is 11, so here is 11.
     parameter [52*8-1:0] FILE_NAME     = "frames.bin", // file name to read, ignore upper and lower case
                                                         // For example, if you want to read a file named "HeLLo123.txt", this parameter can be "hello123.TXT", "HELLO123.txt" or "HEllo123.Txt"
     parameter            SPI_CLK_DIV   = 16             // SD spi_sck freq = clk freq/(2*SPI_CLK_DIV), modify SPI_CLK_DIV to change the SPI speed
